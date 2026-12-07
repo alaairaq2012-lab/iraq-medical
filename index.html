@@ -2,1458 +2,216 @@
 <html lang="ar" dir="rtl">
 <head>
   <meta charset="UTF-8" />
-  <meta name="google-site-verification" content="q4cmdiCgjHqv5qhv_KLaU5Yu4pzErVlpLv_MSbOrTzM"
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>دليلك الطبي العراقي | كل الأطباء في مكان واحد</title>
-  <meta name="description" content="دليلك الطبي العراقي - دليل الأطباء والعيادات في بغداد وجميع محافظات العراق. ابحث حسب الاختصاص أو المنطقة واحجز موعدك بسهولة." />
-  <link rel="icon" type="image/png" href="file_00000000f22882aa10b79cf2bee4346.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <meta name="description" content="دليلك الطبي العراقي - كل الأطباء في مكان واحد. البحث عن الأطباء حسب الاختصاص ومعرفة عناوين العيادات في بغداد والمحافظات وأرقام الحجز المسبق. إدارة وبرمجة وتطوير علاء الجابري." />
+  <meta name="keywords" content="دليلك الطبي العراقي, دليل الأطباء في العراق, أطباء بغداد, عيادات بغداد, حجز موعد طبيب, علاء الجابري" />
+  <meta property="og:title" content="دليلك الطبي العراقي | كل الأطباء في مكان واحد" />
+  <meta property="og:description" content="ابحث عن الطبيب المناسب حسب الاختصاص والمنطقة في بغداد والمحافظات." />
+  <meta property="og:image" content="https://alaairaq2012-lab.github.io/iraq-medical/1796570878636.jpg" />
+  <meta property="og:url" content="https://alaairaq2012-lab.github.io/iraq-medical/" />
+  <link rel="icon" type="image/png" href="file_00000000f228820aa10b79cf2bee4346.png" />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
-
-  <style>body {
-  margin: 0;
-  padding: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
-  background-color: var(--bg, #f4f7fb);
-  color: var(--navy-dark, #041d42);
-  line-height: 1.6;
-}
-
-img {
-  max-width: 100%;
-  height: auto;
-  display: block;
-}
-
-a {
-  color: var(--blue, #0d5bb5);
-  text-decoration: none;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-    :root {
-      --navy: #072c62;
-      --navy-dark: #041d42;
-      --blue: #0d5bb5;
-      --sky: #e9f3ff;
-      --gold: #f5c518;
-      --gold-dark: #d4a306;
-      --red: #d91e2a;
-      --green: #15803d;
-      --bg: #f4f7fb;
-      --card: #ffffff;
-      --text: #16243b;
-      --muted: #5a6a85;
-      --border: #dce5f2;
-      --shadow: 0 10px 30px rgba(7, 44, 98, 0.08);
-      --radius: 18px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: "Cairo", Tahoma, Arial, sans-serif;
-      background-color: var(--bg);
-      color: var(--text);
-      line-height: 1.7;
-    }
-
-    a {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
-
-    /* الشريط العلوي */
-    ..top-strip {
-  background: linear-gradient(90deg, var(--red) 0%, #9b1b1e 35%, #116827 65%, var(--green) 100%);
-  color: #fff;
-  font-size: clamp(0.68rem, 2.5vw, 0.85rem);
-  font-weight: 700;
-  text-align: center;
-  padding: 8px 10px;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-
-
-
-    header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 2px solid var(--border);
-      box-shadow: 0 4px 16px rgba(7, 44, 98, 0.05);
-    }
-
-    .nav-wrap {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 10px 0;
-      gap: 14px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .brand img {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      border: 2px solid var(--gold);
-      object-fit: cover;
-      box-shadow: 0 4px 12px rgba(7, 44, 98, 0.15);
-      background: #fff;
-    }
-
-    .brand-title {
-      font-size: 1.18rem;
-      font-weight: 900;
-      color: var(--navy);
-      line-height: 1.25;
-    }
-
-    .brand-sub {
-      font-size: 0.78rem;
-      color: var(--muted);
-      font-weight: 600;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      padding: 8px 14px;
-      border-radius: 10px;
-      font-weight: 700;
-      font-size: 0.95rem;
-      color: var(--navy);
-      transition: 0.2s;
-    }
-
-    .nav-links a:hover {
-      background: var(--sky);
-      color: var(--blue);
-    }
-
-    .btn-add-nav {
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-      color: #fff !important;
-      border: 1.5px solid var(--gold);
-    }
-
-    .btn-add-nav:hover {
-      opacity: 0.92;
-      transform: translateY(-1px);
-    }
-
-    .menu-toggle {
-      display: none;
-      background: var(--sky);
-      border: 1px solid var(--border);
-      color: var(--navy);
-      font-size: 1.4rem;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      cursor: pointer;
-    }
-
-    /* قسم الواجهة الرئيسية (Hero) */
-    .hero {
-      background: linear-gradient(160deg, var(--navy-dark) 0%, var(--navy) 55%, #1258a8 100%);
-      color: #fff;
-      padding: 36px 0 48px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-grid {
-      display: grid;
-      grid-template-columns: 1.1fr 1fr;
-      gap: 28px;
-      align-items: center;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.14);
-      border: 1px solid rgba(245, 197, 24, 0.55);
-      color: var(--gold);
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      margin-bottom: 14px;
-    }
-
-    .hero h1 {
-      font-size: 2.3rem;
-      font-weight: 900;
-      line-height: 1.3;
-      margin-bottom: 10px;
-    }
-
-    .hero h1 span {
-      color: var(--gold);
-    }
-
-    .hero-slogan {
-      display: inline-block;
-      background: var(--red);
-      color: #fff;
-      font-weight: 800;
-      padding: 5px 16px;
-      border-radius: 10px;
-      font-size: 1.05rem;
-      margin-bottom: 12px;
-      box-shadow: 0 6px 16px rgba(217, 30, 42, 0.35);
-    }
-
-    .hero p {
-      color: #dbeafe;
-      font-size: 1.04rem;
-      margin-bottom: 22px;
-    }
-
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .btn-primary {
-      background: linear-gradient(135deg, var(--gold), #ffd84d);
-      color: var(--navy-dark);
-      border: none;
-      padding: 12px 22px;
-      border-radius: 12px;
-      font-family: inherit;
-      font-weight: 900;
-      font-size: 1rem;
-      cursor: pointer;
-      transition: 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 8px 20px rgba(245, 197, 24, 0.35);
-    }
-
-    .btn-outline {
-      background: rgba(255, 255, 255, 0.1);
-      color: #fff;
-      border: 1.5px solid rgba(255, 255, 255, 0.4);
-      padding: 12px 20px;
-      border-radius: 12px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.98rem;
-      cursor: pointer;
-      transition: 0.2s;
-    }
-
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.2);
-    }
-
-    .hero-banner-card {
-      background: rgba(255, 255, 255, 0.08);
-      padding: 10px;
-      border-radius: 22px;
-      border: 2px solid rgba(245, 197, 24, 0.55);
-      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.28);
-    }
-
-    .hero-banner-card img {
-      width: 100%;
-      display: block;
-      border-radius: 15px;
-      object-fit: cover;
-    }
-
-    /* صندوق البحث والفلترة */
-    .search-section {
-      margin-top: -28px;
-      position: relative;
-      z-index: 20;
-    }
-
-    .search-box {
-      background: #fff;
-      border-radius: var(--radius);
-      padding: 20px;
-      box-shadow: var(--shadow);
-      border: 2px solid var(--border);
-    }
-
-    .search-grid {
-      display: grid;
-      grid-template-columns: 1.6fr 1fr 1fr auto;
-      gap: 12px;
-      align-items: center;
-    }
-
-    .field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .field label {
-      font-size: 0.82rem;
-      font-weight: 800;
-      color: var(--navy);
-    }
-
-    .field input,
-    .field select,
-    .field textarea {
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 12px;
-      border: 1.5px solid var(--border);
-      background: #f8fbff;
-      font-family: inherit;
-      font-size: 0.95rem;
-      color: var(--text);
-      outline: none;
-      transition: 0.2s;
-    }
-
-    .field input:focus,
-    .field select:focus,
-    .field textarea:focus {
-      border-color: var(--blue);
-      background: #fff;
-      box-shadow: 0 0 0 3px rgba(13, 91, 181, 0.12);
-    }
-
-    .btn-search {
-      align-self: end;
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-      color: #fff;
-      border: none;
-      padding: 12px 24px;
-      border-radius: 12px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 1rem;
-      cursor: pointer;
-      height: 46px;
-    }
-
-    .btn-search:hover {
-      opacity: 0.94;
-    }
-
-    /* المزايا الأربع */
-    .section {
-      padding: 48px 0 18px;
-    }
-
-    .section-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-bottom: 22px;
-    }
-
-    .section-head h2 {
-      font-size: 1.55rem;
-      font-weight: 900;
-      color: var(--navy);
-      position: relative;
-      padding-right: 14px;
-    }
-
-    .section-head h2::before {
-      content: "";
-      position: absolute;
-      right: 0;
-      top: 6px;
-      bottom: 6px;
-      width: 5px;
-      border-radius: 4px;
-      background: linear-gradient(180deg, var(--gold), var(--red));
-    }
-
-    .section-head span {
-      color: var(--muted);
-      font-weight: 700;
-      font-size: 0.95rem;
-    }
-
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-    }
-
-    .feature-card {
-      background: #fff;
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: 0 6px 18px rgba(7, 44, 98, 0.05);
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      transition: 0.2s;
-    }
-
-    .feature-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--blue);
-    }
-
-    .feature-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 14px;
-      display: grid;
-      place-items: center;
-      font-size: 1.5rem;
-      flex-shrink: 0;
-      color: #fff;
-    }
-
-    .ic-blue { background: linear-gradient(135deg, #0d5bb5, #2563eb); }
-    .ic-green { background: linear-gradient(135deg, #16a34a, #15803d); }
-    .ic-orange { background: linear-gradient(135deg, #f59e0b, #ea580c); }
-    .ic-purple { background: linear-gradient(135deg, #6d28d9, #4f46e5); }
-
-    .feature-card h3 {
-      font-size: 1rem;
-      font-weight: 800;
-      color: var(--navy);
-      margin-bottom: 2px;
-    }
-
-    .feature-card p {
-      font-size: 0.85rem;
-      color: var(--muted);
-    }
-
-    /* الاختصاصات */
-    .specialties-wrap {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .spec-chip {
-      background: #fff;
-      border: 1.5px solid var(--border);
-      color: var(--navy);
-      padding: 9px 16px;
-      border-radius: 999px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.92rem;
-      cursor: pointer;
-      transition: 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .spec-chip:hover,
-    .spec-chip.active {
-      background: var(--navy);
-      color: var(--gold);
-      border-color: var(--navy);
-    }
-
-    /* بطاقات الأطباء */
-    .doctors-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 18px;
-      margin-top: 10px;
-    }
-
-    .doc-card {
-      background: #fff;
-      border: 1.5px solid var(--border);
-      border-radius: var(--radius);
-      padding: 18px;
-      box-shadow: var(--shadow);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 14px;
-      transition: 0.2s;
-    }
-
-    .doc-card:hover {
-      transform: translateY(-3px);
-      border-color: var(--blue);
-    }
-
-    .doc-top {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 10px;
-    }
-
-    .doc-avatar {
-      width: 54px;
-      height: 54px;
-      border-radius: 14px;
-      background: var(--sky);
-      border: 1.5px solid #bfd7ff;
-      display: grid;
-      place-items: center;
-      font-size: 1.65rem;
-      flex-shrink: 0;
-    }
-
-    .doc-info {
-      flex: 1;
-    }
-
-    .doc-name {
-      font-size: 1.08rem;
-      font-weight: 900;
-      color: var(--navy);
-    }
-
-    .doc-spec {
-      display: inline-block;
-      background: var(--sky);
-      color: var(--blue);
-      font-weight: 800;
-      font-size: 0.82rem;
-      padding: 2px 10px;
-      border-radius: 8px;
-      margin-top: 4px;
-    }
-
-    .verified-badge {
-      background: #dcfce7;
-      color: #166534;
-      font-size: 0.75rem;
-      font-weight: 800;
-      padding: 4px 8px;
-      border-radius: 8px;
-      white-space: nowrap;
-    }
-
-    .doc-meta {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      font-size: 0.9rem;
-      color: var(--muted);
-      border-top: 1px dashed var(--border);
-      padding-top: 12px;
-    }
-
-    .doc-meta div {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .doc-actions {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 8px;
-    }
-
-    .btn-book {
-      background: linear-gradient(135deg, var(--navy), var(--blue));
-      color: #fff;
-      border: none;
-      padding: 10px;
-      border-radius: 10px;
-      font-family: inherit;
-      font-weight: 800;
-      font-size: 0.9rem;
-      cursor: pointer;
-    }
-
-    .btn-call {
-      background: #ecfdf5;
-      color: #065f46;
-      border: 1.5px solid #a7f3d0;
-      padding: 10px;
-      border-radius: 10px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      text-align: center;
-    }
-
-    .empty-state {
-      grid-column: 1 / -1;
-      text-align: center;
-      background: #fff;
-      padding: 40px 20px;
-      border-radius: var(--radius);
-      border: 1.5px dashed var(--border);
-      color: var(--muted);
-      font-weight: 700;
-    }
-
-    /* قسم الطوارئ */
-    .emergency-box {
-      background: linear-gradient(135deg, #fff5f5, #ffffff);
-      border: 2px solid #fecaca;
-      border-radius: var(--radius);
-      padding: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-      margin-top: 18px;
-    }
-
-    .emergency-nums {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .em-pill {
-      background: var(--red);
-      color: #fff;
-      padding: 8px 16px;
-      border-radius: 12px;
-      font-weight: 900;
-      font-size: 0.95rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    /* النوافذ المنبثقة (Modals) */
-    .modal-overlay {
-      position: fixed;
-      inset: 0;
-      background: rgba(4, 29, 66, 0.65);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 2000;
-    }
-
-    .modal-overlay.open {
-      display: flex;
-    }
-
-    .modal {
-      background: #fff;
-      width: 100%;
-      max-width: 500px;
-      border-radius: 20px;
-      padding: 22px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.3);
-      max-height: 90vh;
-      overflow-y: auto;
-    }
-
-    .modal-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 16px;
-      padding-bottom: 10px;
-      border-bottom: 1.5px solid var(--border);
-    }
-
-    .modal-head h3 {
-      color: var(--navy);
-      font-weight: 900;
-      font-size: 1.2rem;
-    }
-
-    .close-btn {
-      background: #f1f5f9;
-      border: none;
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
-      font-size: 1.2rem;
-      cursor: pointer;
-      font-weight: 900;
-    }
-
-    .form-stack {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-    }
-
-    .success-msg {
-      display: none;
-      background: #dcfce7;
-      border: 1.5px solid #86efac;
-      color: #14532d;
-      padding: 14px;
-      border-radius: 12px;
-      font-weight: 800;
-      text-align: center;
-      margin-top: 10px;
-    }
-
-    /* التذييل */
-    footer {
-      margin-top: 54px;
-      background: var(--navy-dark);
-      color: #dbeafe;
-      padding: 36px 0 20px;
-      border-top: 4px solid var(--gold);
-    }
-
-    .footer-grid {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding-bottom: 20px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .footer-brand {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .footer-brand img {
-      width: 56px;
-      height: 56px;
-      border-radius: 14px;
-      border: 2px solid var(--gold);
-    }
-
-    .copyright {
-      text-align: center;
-      padding-top: 16px;
-      font-size: 0.88rem;
-      color: #93c5fd;
-    }
-
-    /* التجاوب مع الموبايل */
-    @media (max-width: 960px) {
-      .hero-grid {
-        grid-template-columns: 1fr;
-      }
-      .search-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .features-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-      .doctors-grid {
-        grid-template-columns: 1fr 1fr;
-      }
-    }
-
-    @media (max-width: 680px) {
-      .menu-toggle {
-        display: grid;
-        place-items: center;
-      }
-      .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        right: 16px;
-        left: 16px;
-        background: #fff;
-        flex-direction: column;
-        padding: 14px;
-        border-radius: 16px;
-        border: 1.5px solid var(--border);
-        box-shadow: var(--shadow);
-      }
-      .nav-links.show {
-        display: flex;
-      }
-      .nav-links a {
-        width: 100%;
-        text-align: center;
-      }
-      .hero h1 {
-        font-size: 1.7rem;
-      }
-      .search-grid,
-      .features-grid,
-      .doctors-grid {
-        grid-template-columns: 1fr;
-      }
-    }
+  <style>
+    :root{--p:#0b5ed7;--pd:#063680;--pl:#e8f1ff;--red:#d92638;--gold:#ffd43b;--grn:#198754;--bg:#f2f7fe;--txt:#16243d;--mut:#5d6b82;--brd:#dce6f5}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
+    a{text-decoration:none;color:inherit}
+    .c{width:min(1180px,92%);margin:0 auto}
+    header{background:#fff;border-bottom:1px solid var(--brd);position:sticky;top:0;z-index:99}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0;gap:12px}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;color:var(--pd)}
+    .logo-img{width:48px;height:48px;border-radius:12px;object-fit:cover;border:1.5px solid var(--brd)}
+    .links{display:flex;gap:20px;font-weight:700;color:var(--mut)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;cursor:pointer;font-family:inherit;font-weight:700;border-radius:11px;padding:9px 16px;font-size:.92rem}
+    .bp{background:linear-gradient(135deg,var(--p),var(--pd));color:#fff}
+    .bo{background:#fff;color:var(--p);border:1.5px solid var(--p)}
+    .bgold{background:var(--gold);color:#16243d;font-weight:900}
+    .bfb{background:#1877f2;color:#fff}
+    .banner-wrap{background:linear-gradient(180deg,#063680,#0b5ed7);padding:18px 0 34px}
+    .poster-box{border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.35);background:#073b8c}
+    .poster-box img{width:100%;height:auto;display:block}
+    .search-card{background:#fff;margin:-22px auto 30px;position:relative;z-index:5;padding:16px;border-radius:18px;box-shadow:0 12px 30px rgba(11,94,215,.12);border:1px solid var(--brd)}
+    .sbox{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:8px;margin-top:8px}
+    .sbox input,.sbox select{width:100%;padding:10px;border:1.5px solid var(--brd);border-radius:10px;font-family:inherit;background:#f8fbff}
+    .hi{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
+    .hc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:18px;text-align:center}
+    .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
+    .chip{border:1.5px solid var(--brd);background:#fff;padding:6px 14px;border-radius:999px;font-family:inherit;font-weight:700;cursor:pointer}
+    .chip.active,.chip:hover{background:var(--p);border-color:var(--p);color:#fff}
+    .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-bottom:36px}
+    .dc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+    .dt{display:flex;gap:12px;align-items:center}
+    .av{width:50px;height:50px;border-radius:14px;background:var(--pl);color:var(--pd);display:grid;place-items:center;font-weight:900;font-size:1.25rem;flex-shrink:0}
+    .dm{background:#f8fbff;padding:10px;border-radius:10px;font-size:.88rem;color:var(--mut);display:grid;gap:4px}
+    .dm div{display:flex;justify-content:space-between;gap:8px}.dm strong{color:var(--txt)}
+    .da{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
+    .apk-box{background:linear-gradient(135deg,#063680,#0b5ed7);color:#fff;border-radius:20px;padding:24px 28px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+    .apk-info{display:flex;align-items:center;gap:14px}
+    .apk-logo{width:64px;height:64px;border-radius:16px;border:2px solid var(--gold);object-fit:cover;flex-shrink:0}
+    .dev{background:#fff;border:1.5px solid var(--brd);border-radius:18px;padding:20px 24px;margin-bottom:34px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
+    footer{background:#062356;color:#dbeafe;padding:24px 0;text-align:center}
+    .f-logo{width:54px;height:54px;border-radius:14px;margin-bottom:8px;border:2px solid var(--gold)}
+    .mbg{position:fixed;inset:0;background:rgba(9,25,58,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:999}
+    .mbg.open{display:flex}.mod{background:#fff;width:min(420px,100%);border-radius:16px;padding:20px}
+    .fg{margin-bottom:10px}.fg label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
+    .fg input{width:100%;padding:9px;border:1.5px solid var(--brd);border-radius:9px;font-family:inherit}
+    .toast{position:fixed;bottom:20px;left:20px;background:var(--grn);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;display:none;z-index:1000}
+    .toast.show{display:block}
+    @media(max-width:900px){.sbox,.hi{grid-template-columns:1fr}.links{display:none}}
   </style>
 </head>
 <body>
-
-  <div class="top-strip">
-    🇮🇶 دليلك الطبي العراقي — صحتك .. أولويتنا | لأن صحتك تهمنا
-  </div>
-
   <header>
-    <div class="container nav-wrap">
-      <a href="#top" class="brand">
-        <img src="file_00000000f22882aa10b79cf2bee4346.png" alt="شعار دليلك الطبي العراقي" onerror="this.style.display='none'" />
-        <div>
-          <div class="brand-title">دليلك الطبي العراقي</div>
-          <div class="brand-sub">دليل الأطباء والعيادات في العراق</div>
-        </div>
+    <div class="c nav">
+      <a href="#" class="brand">
+        <img class="logo-img" src="file_00000000f228820aa10b79cf2bee4346.png" alt="شعار دليلك الطبي العراقي" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
+        <span>دليلك الطبي العراقي</span>
       </a>
-
-      <button class="menu-toggle" id="menuToggle" aria-label="القائمة">☰</button>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#search">ابحث عن طبيب</a></li>
-        <li><a href="#specialties">الاختصاصات</a></li>
-        <li><a href="#doctors">دليل العيادات</a></li>
-        <li><a href="#emergency">الطوارئ</a></li>
-        <li><a href="#" class="btn-add-nav" id="openAddDoctorBtn">+ أضف عيادتك</a></li>
-      </ul>
+      <nav class="links"><a href="#doctors">الأطباء</a><a href="#app">تحميل التطبيق</a><a href="#management">إدارة الموقع</a></nav>
+      <div style="display:flex;gap:8px">
+        <button class="btn bo" onclick="openM('joinM')">انضم كطبيب</button>
+        <a href="#app" class="btn bp">تحميل APK</a>
+      </div>
     </div>
   </header>
 
-  <section class="hero" id="top">
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-badge">🩺 منصة الرعاية الطبية الأولى في العراق</div>
-        <h1>دليلك <span>الطبي العراقي</span></h1>
-        <div class="hero-slogan">كل الأطباء في مكان واحد</div>
-        <p>لصحة أفضل .. ولمجتمع أرقى. ابحث عن أفضل الأطباء المعتمدين، اعرف عناوين العيادات في بغداد والمحافظات، واحصل على أرقام الاتصال والحجز المسبق بسهولة.</p>
-        <div class="hero-actions">
-          <a href="#doctors" class="btn-primary">🔍 تصفح الأطباء والعيادات</a>
-          <button class="btn-outline" id="heroAddBtn">➕ سجل عيادتك في الدليل</button>
-        </div>
-      </div>
-
-      <div class="hero-banner-card">
-        <img src="1796570878636.jpg" alt="دليلك الطبي العراقي - كل الأطباء في مكان واحد" onerror="this.parentElement.style.display='none'" />
+  <section class="banner-wrap">
+    <div class="c">
+      <div class="poster-box">
+        <img src="1796570878636.jpg" alt="دليلك الطبي العراقي" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/1796570878636.jpg';}" />
       </div>
     </div>
   </section>
 
-  <section class="search-section" id="search">
-    <div class="container">
-      <div class="search-box">
-        <div class="search-grid">
-          <div class="field">
-            <label for="searchInput">اسم الطبيب أو المنطقة أو العنوان</label>
-            <input type="text" id="searchInput" placeholder="مثال: الحارثية، المنصور، د. أحمد، قلبية..." />
-          </div>
-
-          <div class="field">
-            <label for="govFilter">المحافظة</label>
-            <select id="govFilter">
-              <option value="">كل المحافظات</option>
-              <option value="بغداد">بغداد</option>
-              <option value="البصرة">البصرة</option>
-              <option value="نينوى">نينوى</option>
-              <option value="أربيل">أربيل</option>
-              <option value="النجف">النجف الأشرف</option>
-              <option value="كربلاء">كربلاء المقدسة</option>
-              <option value="بابل">بابل</option>
-              <option value="كركوك">كركوك</option>
-              <option value="السليمانية">السليمانية</option>
-              <option value="دهوك">دهوك</option>
-              <option value="الأنبار">الأنبار</option>
-              <option value="ديالى">ديالى</option>
-              <option value="صلاح الدين">صلاح الدين</option>
-              <option value="واسط">واسط</option>
-              <option value="الديوانية">الديوانية</option>
-              <option value="ذي قار">ذي قار</option>
-              <option value="ميسان">ميسان</option>
-              <option value="المثنى">المثنى</option>
-            </select>
-          </div>
-
-          <div class="field">
-            <label for="specFilter">الاختصاص الطبي</label>
-            <select id="specFilter">
-              <option value="">كل الاختصاصات</option>
-              <option value="الباطنية والقلبية">الباطنية والقلبية</option>
-              <option value="طب الأطفال">طب الأطفال</option>
-              <option value="النسائية والتوليد">النسائية والتوليد</option>
-              <option value="طب الأسنان">طب الأسنان</option>
-              <option value="العظام والمفاصل">العظام والمفاصل</option>
-              <option value="طب العيون">طب العيون</option>
-              <option value="الجلدية والتجميل">الجلدية والتجميل</option>
-              <option value="الأنف والأذن والحنجرة">الأنف والأذن والحنجرة</option>
-              <option value="الجراحة العامة">الجراحة العامة</option>
-              <option value="المختبرات والأشعة">المختبرات والأشعة</option>
-            </select>
-          </div>
-
-          <button class="btn-search" id="resetFiltersBtn" type="button">عرض الكل</button>
-        </div>
-      </div>
+  <section class="c search-card">
+    <strong style="color:var(--pd)">🔍 ابحث عن الطبيب المناسب بسهولة:</strong>
+    <div class="sbox">
+      <input id="q" placeholder="ابحث حسب الاسم أو الاختصاص أو المنطقة..." oninput="filterD()" />
+      <select id="sp" onchange="filterD()">
+        <option value="الكل">كل الاختصاصات</option>
+        <option value="قلبية">قلبية</option><option value="باطنية">باطنية</option>
+        <option value="أطفال">أطفال</option><option value="نسائية وتوليد">نسائية وتوليد</option>
+        <option value="عيون">عيون</option><option value="أسنان">أسنان</option>
+      </select>
+      <select id="ct" onchange="filterD()">
+        <option value="الكل">كل المناطق</option>
+        <option value="بغداد - المنصور">بغداد - المنصور</option><option value="بغداد - الكرادة">بغداد - الكرادة</option>
+        <option value="بغداد - الحارثية">بغداد - الحارثية</option><option value="البصرة">البصرة</option><option value="أربيل">أربيل</option>
+      </select>
+      <button class="btn bp" onclick="filterD()">بحث</button>
     </div>
   </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="features-grid">
-        <div class="feature-card">
-          <div class="feature-icon ic-blue">🩺</div>
-          <div>
-            <h3>البحث حسب الاختصاص</h3>
-            <p>أطباء معتمدون في كافة التخصصات الطبية.</p>
-          </div>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon ic-green">📍</div>
-          <div>
-            <h3>عناوين العيادات</h3>
-            <p>مواقع دقيقة في بغداد وجميع المحافظات.</p>
-          </div>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon ic-orange">📞</div>
-          <div>
-            <h3>الاتصال والحجز المسبق</h3>
-            <p>أرقام مباشرة وسرعة في تثبيت الموعد.</p>
-          </div>
-        </div>
-        <div class="feature-card">
-          <div class="feature-icon ic-purple">📱</div>
-          <div>
-            <h3>وصول سريع وسهل</h3>
-            <p>تصميم مخصص للموبايل والكمبيوتر.</p>
-          </div>
-        </div>
-      </div>
-    </div>
+  <section class="c hi">
+    <div class="hc"><h3>👨‍⚕️ أطباء معتمدون</h3><p style="color:var(--mut)">أطباء واستشاريون معتمدون في العراق.</p></div>
+    <div class="hc"><h3>📍 مواقع العيادات</h3><p style="color:var(--mut)">معرفة عناوين العيادات في بغداد والمحافظات.</p></div>
+    <div class="hc"><h3>🩺 اختصاصات متنوعة</h3><p style="color:var(--mut)">أرقام الاتصال والحجز المسبق في مكان واحد.</p></div>
   </section>
 
-  <section class="section" id="specialties">
-    <div class="container">
-      <div class="section-head">
-        <h2>الاختصاصات المتنوعة</h2>
-        <span>اختر التخصص لتصفية الأطباء مباشرة</span>
-      </div>
-      <div class="specialties-wrap" id="specChips">
-        <button class="spec-chip active" data-spec="">✨ الكل</button>
-        <button class="spec-chip" data-spec="الباطنية والقلبية">❤️ الباطنية والقلبية</button>
-        <button class="spec-chip" data-spec="طب الأطفال">👶 طب الأطفال</button>
-        <button class="spec-chip" data-spec="النسائية والتوليد">🤱 النسائية والتوليد</button>
-        <button class="spec-chip" data-spec="طب الأسنان">🦷 طب الأسنان</button>
-        <button class="spec-chip" data-spec="العظام والمفاصل">🦴 العظام والمفاصل</button>
-        <button class="spec-chip" data-spec="طب العيون">👁️ طب العيون</button>
-        <button class="spec-chip" data-spec="الجلدية والتجميل">✨ الجلدية والتجميل</button>
-        <button class="spec-chip" data-spec="الأنف والأذن والحنجرة">👂 الأنف والأذن والحنجرة</button>
-        <button class="spec-chip" data-spec="الجراحة العامة">🏥 الجراحة العامة</button>
-        <button class="spec-chip" data-spec="المختبرات والأشعة">🔬 المختبرات والأشعة</button>
-      </div>
+  <section class="c" id="doctors">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+      <h2 style="color:var(--pd)">دليل الأطباء والعيادات</h2>
+      <span id="cnt" style="color:var(--mut);font-weight:700"></span>
     </div>
+    <div class="chips">
+      <button class="chip active" onclick="chip(this,'الكل')">الكل</button>
+      <button class="chip" onclick="chip(this,'قلبية')">قلبية</button>
+      <button class="chip" onclick="chip(this,'باطنية')">باطنية</button>
+      <button class="chip" onclick="chip(this,'أطفال')">أطفال</button>
+      <button class="chip" onclick="chip(this,'نسائية وتوليد')">نسائية وتوليد</button>
+      <button class="chip" onclick="chip(this,'عيون')">عيون</button>
+      <button class="chip" onclick="chip(this,'أسنان')">أسنان</button>
+    </div>
+    <div class="dgrid" id="grid"></div>
   </section>
 
-  <section class="section" id="doctors">
-    <div class="container">
-      <div class="section-head">
-        <h2>الأطباء والعيادات المعتمدة</h2>
-        <span id="resultsCount">جاري التحميل...</span>
-      </div>
-      <div class="doctors-grid" id="doctorsGrid"></div>
-    </div>
-  </section>
-
-  <section class="section" id="emergency">
-    <div class="container">
-      <div class="emergency-box">
+  <section class="c" id="app">
+    <div class="apk-box">
+      <div class="apk-info">
+        <img class="apk-logo" src="file_00000000f228820aa10b79cf2bee4346.png" alt="أيقونة التطبيق" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
         <div>
-          <h3 style="color: var(--red); font-weight: 900; font-size: 1.2rem;">🚑 أرقام الطوارئ المجانية في العراق</h3>
-          <p style="color: var(--muted); font-size: 0.92rem;">في الحالات الحرجة والطارئة يرجى الاتصال فوراً:</p>
-        </div>
-        <div class="emergency-nums">
-          <a href="tel:122" class="em-pill">🚑 الإسعاف الفوري: 122</a>
-          <a href="tel:104" class="em-pill" style="background: var(--navy);">🚓 النجدة: 104</a>
-          <a href="tel:115" class="em-pill" style="background: #b45309;">🚒 الدفاع المدني: 115</a>
+          <h2 style="color:var(--gold)">📱 حمّل تطبيق دليلك الطبي العراقي (Android APK)</h2>
+          <p style="color:#dbeafe">صحتك .. أولويتنا. ثبّت التطبيق مباشرة على هاتفك للوصول السريع للأطباء والعيادات.</p>
+          <small style="color:#bfdbfe">الإصدار 1.0 • يعمل على أجهزة أندرويد</small>
         </div>
       </div>
+      <a class="btn bgold" href="app.apk" download="دليلك-الطبي-العراقي.apk" onclick="toast('بدأ تحميل ملف التطبيق APK...')">⬇️ تحميل التطبيق الآن (APK)</a>
+    </div>
+  </section>
+
+  <section class="c" id="management">
+    <div class="dev">
+      <div>
+        <h3 style="color:var(--pd);font-weight:900">💻 إدارة وبرمجة وتطوير علاء الجابري</h3>
+        <p style="color:var(--mut);font-weight:700">لأن صحتك تهمنا — للتواصل مع إدارة الموقع:</p>
+      </div>
+      <a class="btn bfb" href="https://www.facebook.com/share/1HLcaEKdns/" target="_blank" rel="noopener noreferrer">حساب الفيسبوك — علاء الجابري</a>
     </div>
   </section>
 
   <footer>
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <img src="file_00000000f22882aa10b79cf2bee4346.png" alt="شعار دليلك الطبي العراقي" onerror="this.style.display='none'" />
-          <div>
-            <h3 style="color: var(--gold); font-weight: 900;">دليلك الطبي العراقي</h3>
-            <p style="font-size: 0.9rem;">كل الأطباء في مكان واحد — لأن صحتك تهمنا</p>
-          </div>
-        </div>
-        <div style="font-size: 0.92rem;">
-          📍 بغداد وكافة محافظات العراق • 🩺 دليل الأطباء والعيادات
-        </div>
-      </div>
-      <div class="copyright">
-        © 2026 دليلك الطبي العراقي — جميع الحقوق محفوظة
-      </div>
+    <div class="c">
+      <img class="f-logo" src="file_00000000f228820aa10b79cf2bee4346.png" alt="شعار دليلك الطبي العراقي" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
+      <p style="color:var(--gold);font-weight:800">لأن صحتك تهمنا — دليلك الطبي العراقي</p>
+      <p>إدارة وبرمجة وتطوير <strong style="color:var(--gold)">علاء الجابري</strong> | <a href="https://www.facebook.com/share/1HLcaEKdns/" target="_blank" rel="noopener noreferrer" style="text-decoration:underline;color:#93c5fd">فيسبوك</a></p>
     </div>
   </footer>
 
-  <!-- نافذة الحجز المسبق -->
-  <div class="modal-overlay" id="bookingModal">
-    <div class="modal">
-      <div class="modal-head">
-        <h3>📅 حجز موعد مسبق</h3>
-        <button class="close-btn" id="closeBookingModal">×</button>
-      </div>
-      <form class="form-stack" id="bookingForm">
-        <div style="background: var(--sky); padding: 10px 14px; border-radius: 12px; font-weight: 800; color: var(--navy);" id="bookingDoctorLabel"></div>
+  <div class="mbg" id="bookM"><div class="mod">
+    <div style="display:flex;justify-content:space-between;margin-bottom:12px"><h3 id="mTitle">حجز موعد</h3><button onclick="closeM('bookM')" style="border:none;background:#eee;width:30px;height:30px;border-radius:50%;cursor:pointer">✕</button></div>
+    <form onsubmit="book(event)">
+      <input type="hidden" id="docName" />
+      <div class="fg"><label>اسم المريض</label><input id="pName" required placeholder="علي حسين" /></div>
+      <div class="fg"><label>رقم الهاتف</label><input id="pPhone" type="tel" required placeholder="0770xxxxxxx" /></div>
+      <div class="fg"><label>تاريخ المراجعة</label><input id="pDate" type="date" required /></div>
+      <button class="btn bp" style="width:100%">تأكيد الحجز</button>
+    </form>
+  </div></div>
 
-        <div class="field">
-          <label for="patientName">اسم المريض الكامل</label>
-          <input type="text" id="patientName" required placeholder="أدخل اسمك الثلاثي" />
-        </div>
-        <div class="field">
-          <label for="patientPhone">رقم الهاتف / الواتساب</label>
-          <input type="tel" id="patientPhone" required placeholder="07XXXXXXXXX" />
-        </div>
-        <div class="field">
-          <label for="bookingDate">التاريخ المفضل للمراجعة</label>
-          <input type="date" id="bookingDate" required />
-        </div>
-        <div class="field">
-          <label for="patientNotes">ملاحظات إضافية (اختياري)</label>
-          <textarea id="patientNotes" rows="2" placeholder="الحالة أو الوقت المناسب..."></textarea>
-        </div>
+  <div class="mbg" id="joinM"><div class="mod">
+    <div style="display:flex;justify-content:space-between;margin-bottom:12px"><h3>تسجيل طبيب جديد</h3><button onclick="closeM('joinM')" style="border:none;background:#eee;width:30px;height:30px;border-radius:50%;cursor:pointer">✕</button></div>
+    <form onsubmit="addDoc(event)">
+      <div class="fg"><label>اسم الطبيب</label><input id="nName" required placeholder="د. ..." /></div>
+      <div class="fg"><label>الاختصاص</label><input id="nSpec" required placeholder="قلبية، باطنية..." /></div>
+      <div class="fg"><label>المنطقة / المحافظة</label><input id="nCity" required placeholder="بغداد - المنصور" /></div>
+      <div class="fg"><label>العنوان</label><input id="nAddr" required placeholder="اسم الشارع أو المجمع" /></div>
+      <div class="fg"><label>الهاتف</label><input id="nPhone" type="tel" required placeholder="0770xxxxxxx" /></div>
+      <button class="btn bp" style="width:100%">إضافة للدليل</button>
+    </form>
+  </div></div>
 
-        <button type="submit" class="btn-primary" style="justify-content: center;">✅ تأكيد طلب الحجز</button>
-        <div class="success-msg" id="bookingSuccess"></div>
-      </form>
-    </div>
-  </div>
-
-  <!-- نافذة إضافة عيادة -->
-  <div class="modal-overlay" id="addDoctorModal">
-    <div class="modal">
-      <div class="modal-head">
-        <h3>➕ إضافة طبيب / عيادة للدليل</h3>
-        <button class="close-btn" id="closeAddModal">×</button>
-      </div>
-      <form class="form-stack" id="addDoctorForm">
-        <div class="field">
-          <label for="newDocName">اسم الطبيب أو المركز</label>
-          <input type="text" id="newDocName" required placeholder="مثال: د. علي حسين محمد" />
-        </div>
-        <div class="field">
-          <label for="newDocSpec">الاختصاص</label>
-          <select id="newDocSpec" required>
-            <option value="الباطنية والقلبية">الباطنية والقلبية</option>
-            <option value="طب الأطفال">طب الأطفال</option>
-            <option value="النسائية والتوليد">النسائية والتوليد</option>
-            <option value="طب الأسنان">طب الأسنان</option>
-            <option value="العظام والمفاصل">العظام والمفاصل</option>
-            <option value="طب العيون">طب العيون</option>
-            <option value="الجلدية والتجميل">الجلدية والتجميل</option>
-            <option value="الأنف والأذن والحنجرة">الأنف والأذن والحنجرة</option>
-            <option value="الجراحة العامة">الجراحة العامة</option>
-            <option value="المختبرات والأشعة">المختبرات والأشعة</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="newDocGov">المحافظة</label>
-          <select id="newDocGov" required>
-            <option value="بغداد">بغداد</option>
-            <option value="البصرة">البصرة</option>
-            <option value="نينوى">نينوى</option>
-            <option value="أربيل">أربيل</option>
-            <option value="النجف">النجف</option>
-            <option value="كربلاء">كربلاء</option>
-            <option value="بابل">بابل</option>
-            <option value="كركوك">كركوك</option>
-            <option value="السليمانية">السليمانية</option>
-            <option value="دهوك">دهوك</option>
-            <option value="الأنبار">الأنبار</option>
-            <option value="ديالى">ديالى</option>
-            <option value="صلاح الدين">صلاح الدين</option>
-            <option value="واسط">واسط</option>
-            <option value="الديوانية">الديوانية</option>
-            <option value="ذي قار">ذي قار</option>
-            <option value="ميسان">ميسان</option>
-            <option value="المثنى">المثنى</option>
-          </select>
-        </div>
-        <div class="field">
-          <label for="newDocAddress">عنوان العيادة التفصيلي</label>
-          <input type="text" id="newDocAddress" required placeholder="مثال: المنصور - شارع 14 رمضان - مجمع..." />
-        </div>
-        <div class="field">
-          <label for="newDocHours">أوقات الدوام</label>
-          <input type="text" id="newDocHours" required placeholder="مثال: السبت - الخميس (4 عصراً - 9 مساءً)" />
-        </div>
-        <div class="field">
-          <label for="newDocPhone">رقم الهاتف للحجز</label>
-          <input type="tel" id="newDocPhone" required placeholder="07700000000" />
-        </div>
-        <button type="submit" class="btn-primary" style="justify-content: center;">💾 حفظ وإضافة إلى الدليل</button>
-      </form>
-    </div>
-  </div>
+  <div class="toast" id="tst"></div>
 
   <script>
-    // قائمة الأطباء (نماذج تجريبية — يمكنك تعديلها وإضافة بياناتك الحقيقية هنا)
-    const defaultDoctors = [
-      {
-        name: "د. محمد عبد الكريم الجبوري",
-        specialty: "الباطنية والقلبية",
-        governorate: "بغداد",
-        address: "الحارثية - شارع الكندي - مجمع الشفاء الطبي",
-        hours: "السبت - الخميس: 4:00 عصراً - 8:30 مساءً",
-        phone: "07700000101",
-        icon: "❤️"
-      },
-      {
-        name: "د. زينب علي الربيعي",
-        specialty: "النسائية والتوليد",
-        governorate: "بغداد",
-        address: "المنصور - تقاطع الرواد - عمارة النخيل",
-        hours: "السبت - الأربعاء: 3:30 عصراً - 8:00 مساءً",
-        phone: "07800000102",
-        icon: "🤱"
-      },
-      {
-        name: "د. أحمد طارق العاني",
-        specialty: "طب الأسنان",
-        governorate: "بغداد",
-        address: "الكرادة داخل - قرب ساحة كهرمانة",
-        hours: "يومياً عدا الجمعة: 10:00 صباحاً - 9:00 مساءً",
-        phone: "07700000103",
-        icon: "🦷"
-      },
-      {
-        name: "د. سرمد نجم الدين",
-        specialty: "طب الأطفال",
-        governorate: "البصرة",
-        address: "العشار - شارع الأطباء - بناية الأمل",
-        hours: "السبت - الخميس: 4:00 عصراً - 9:00 مساءً",
-        phone: "07710000104",
-        icon: "👶"
-      },
-      {
-        name: "د. حيدر صباح الموسوي",
-        specialty: "العظام والمفاصل",
-        governorate: "النجف",
-        address: "حي السعد - شارع المثنى الطبي",
-        hours: "السبت - الخميس: 3:00 عصراً - 8:00 مساءً",
-        phone: "07810000105",
-        icon: "🦴"
-      },
-      {
-        name: "د. نور الهدى الخفاجي",
-        specialty: "طب العيون",
-        governorate: "أربيل",
-        address: "شارع 60 متري - قرب مستشفى رزكاري",
-        hours: "الأحد - الخميس: 2:00 ظهراً - 7:30 مساءً",
-        phone: "07500000106",
-        icon: "👁️"
-      },
-      {
-        name: "د. مصطفى كامل العبيدي",
-        specialty: "الجلدية والتجميل",
-        governorate: "نينوى",
-        address: "الموصل - المجموعة الثقافية - شارع الأطباء",
-        hours: "السبت - الخميس: 3:00 عصراً - 8:00 مساءً",
-        phone: "07720000107",
-        icon: "✨"
-      },
-      {
-        name: "مختبر الدقة التخصصي",
-        specialty: "المختبرات والأشعة",
-        governorate: "كربلاء",
-        address: "حي الحسين - قرب المستشفى الحسيني",
-        hours: "يومياً: 8:00 صباحاً - 10:00 مساءً",
-        phone: "07820000108",
-        icon: "🔬"
-      },
-      {
-        name: "د. مهند فاضل الدليمي",
-        specialty: "الأنف والأذن والحنجرة",
-        governorate: "بغداد",
-        address: "زيونة - شارع الربيعي - مقابل دار الأزياء",
-        hours: "السبت - الأربعاء: 4:30 عصراً - 8:30 مساءً",
-        phone: "07730000109",
-        icon: "👂"
-      }
+    const docs=[
+      {n:"د. أحمد عبد الستار الجبوري",s:"قلبية",t:"استشاري أمراض القلب والقسطرة",c:"بغداد - الحارثية",a:"شارع الكندي - مجمع الرافدين",p:"07701234567"},
+      {n:"د. زهراء محمد الحسيني",s:"نسائية وتوليد",t:"اختصاصية النسائية والتوليد",c:"بغداد - المنصور",a:"شارع 14 رمضان - قرب الرواد",p:"07801234567"},
+      {n:"د. مصطفى كريم الربيعي",s:"باطنية",t:"استشاري الباطنية والسكري",c:"بغداد - الكرادة",a:"الكرادة داخل - قرب الراهبات",p:"07711234567"},
+      {n:"د. حيدر صباح الموسوي",s:"عيون",t:"جراحة العيون والليزك",c:"البصرة",a:"العشار - شارع الوطن الطبي",p:"07721234567"},
+      {n:"د. نور الهدى طارق",s:"أسنان",t:"تجميل وزراعة الأسنان",c:"أربيل",a:"شارع 60 متري - مركز أربيل",p:"07501234567"}
     ];
-
-    const STORAGE_KEY = "iraq_medical_custom_doctors_v1";
-
-    function loadDoctors() {
-      try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-        return Array.isArray(saved) ? [...saved, ...defaultDoctors] : defaultDoctors;
-      } catch {
-        return defaultDoctors;
-      }
+    function render(l){
+      document.getElementById("cnt").textContent=`عرض ${l.length} طبيب`;
+      document.getElementById("grid").innerHTML=l.length?l.map(d=>`
+        <div class="dc">
+          <div class="dt"><div class="av">${d.n.replace("د. ","")[0]||"د"}</div><div><strong style="color:var(--pd)">${d.n} ✓</strong><div style="color:var(--red);font-size:.88rem;font-weight:700">${d.t}</div></div></div>
+          <div class="dm"><div><span>المنطقة:</span><strong>${d.c}</strong></div><div><span>العنوان:</span><strong>${d.a}</strong></div><div><span>الهاتف:</span><strong dir="ltr">${d.p}</strong></div></div>
+          <div class="da"><button class="btn bp" onclick="openB('${d.n}')">حجز موعد</button><a class="btn bo" href="tel:${d.p}">اتصال</a></div>
+        </div>`).join(""):`<div style="grid-column:1/-1;text-align:center;background:#fff;padding:30px;border-radius:16px">لا توجد نتائج مطابقة</div>`;
     }
-
-    let allDoctors = loadDoctors();
-
-    function escapeHtml(str) {
-      return String(str)
-        .replace(/&/g, "&amp;")
-        .replace(/</g, "&lt;")
-        .replace(/>/g, "&gt;")
-        .replace(/"/g, "&quot;")
-        .replace(/'/g, "&#39;");
+    function filterD(){
+      const q=document.getElementById("q").value.trim().toLowerCase(),s=document.getElementById("sp").value,c=document.getElementById("ct").value;
+      render(docs.filter(d=>(!q||d.n.toLowerCase().includes(q)||d.t.toLowerCase().includes(q)||d.c.toLowerCase().includes(q))&&(s==="الكل"||d.s===s)&&(c==="الكل"||d.c===c)));
     }
-
-    const doctorsGrid = document.getElementById("doctorsGrid");
-    const resultsCount = document.getElementById("resultsCount");
-    const searchInput = document.getElementById("searchInput");
-    const govFilter = document.getElementById("govFilter");
-    const specFilter = document.getElementById("specFilter");
-    const specChips = document.querySelectorAll(".spec-chip");
-
-    function renderDoctors() {
-      const q = searchInput.value.trim().toLowerCase();
-      const gov = govFilter.value;
-      const spec = specFilter.value;
-
-      const filtered = allDoctors.filter((doc) => {
-        const matchQuery =
-          !q ||
-          doc.name.toLowerCase().includes(q) ||
-          doc.specialty.toLowerCase().includes(q) ||
-          doc.governorate.toLowerCase().includes(q) ||
-          doc.address.toLowerCase().includes(q);
-        const matchGov = !gov || doc.governorate === gov;
-        const matchSpec = !spec || doc.specialty === spec;
-        return matchQuery && matchGov && matchSpec;
-      });
-
-      resultsCount.textContent = `عدد النتائج: ${filtered.length} عيادة / طبيب`;
-
-      if (filtered.length === 0) {
-        doctorsGrid.innerHTML = `<div class="empty-state">لم يتم العثور على نتائج مطابقة لبحثك. جرّب تغيير المحافظة أو الاختصاص.</div>`;
-        return;
-      }
-
-      doctorsGrid.innerHTML = filtered
-        .map(
-          (doc) => `
-          <article class="doc-card">
-            <div>
-              <div class="doc-top">
-                <div class="doc-avatar">${escapeHtml(doc.icon || "🩺")}</div>
-                <div class="doc-info">
-                  <div class="doc-name">${escapeHtml(doc.name)}</div>
-                  <span class="doc-spec">${escapeHtml(doc.specialty)}</span>
-                </div>
-                <span class="verified-badge">✔ معتمد</span>
-              </div>
-
-              <div class="doc-meta" style="margin-top: 12px;">
-                <div>📍 <span><strong>${escapeHtml(doc.governorate)}</strong> — ${escapeHtml(doc.address)}</span></div>
-                <div>🕒 <span>${escapeHtml(doc.hours)}</span></div>
-                <div>📞 <span dir="ltr">${escapeHtml(doc.phone)}</span></div>
-              </div>
-            </div>
-
-            <div class="doc-actions">
-              <button class="btn-book" type="button" onclick="openBooking('${escapeHtml(doc.name)}', '${escapeHtml(doc.specialty)}')">📅 حجز مسبق</button>
-              <a class="btn-call" href="tel:${escapeHtml(doc.phone)}">📞 اتصال</a>
-            </div>
-          </article>
-        `
-        )
-        .join("");
-    }
-
-    searchInput.addEventListener("input", renderDoctors);
-    govFilter.addEventListener("change", renderDoctors);
-    specFilter.addEventListener("change", () => {
-      specChips.forEach((c) => c.classList.toggle("active", c.dataset.spec === specFilter.value));
-      renderDoctors();
-    });
-
-    specChips.forEach((chip) => {
-      chip.addEventListener("click", () => {
-        specChips.forEach((c) => c.classList.remove("active"));
-        chip.classList.add("active");
-        specFilter.value = chip.dataset.spec;
-        renderDoctors();
-        document.getElementById("doctors").scrollIntoView({ behavior: "smooth" });
-      });
-    });
-
-    document.getElementById("resetFiltersBtn").addEventListener("click", () => {
-      searchInput.value = "";
-      govFilter.value = "";
-      specFilter.value = "";
-      specChips.forEach((c) => c.classList.toggle("active", c.dataset.spec === ""));
-      renderDoctors();
-    });
-
-    // قائمة الموبايل
-    const menuToggle = document.getElementById("menuToggle");
-    const navLinks = document.getElementById("navLinks");
-    menuToggle.addEventListener("click", () => navLinks.classList.toggle("show"));
-    navLinks.querySelectorAll("a").forEach((link) => {
-      link.addEventListener("click", () => navLinks.classList.remove("show"));
-    });
-
-    // نافذة الحجز
-    const bookingModal = document.getElementById("bookingModal");
-    const bookingDoctorLabel = document.getElementById("bookingDoctorLabel");
-    const bookingForm = document.getElementById("bookingForm");
-    const bookingSuccess = document.getElementById("bookingSuccess");
-
-    window.openBooking = function (name, spec) {
-      bookingDoctorLabel.textContent = `${name} — ${spec}`;
-      bookingSuccess.style.display = "none";
-      bookingForm.reset();
-      bookingModal.classList.add("open");
-    };
-
-    document.getElementById("closeBookingModal").addEventListener("click", () => {
-      bookingModal.classList.remove("open");
-    });
-
-    bookingForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const patient = document.getElementById("patientName").value.trim();
-      const date = document.getElementById("bookingDate").value;
-      bookingSuccess.textContent = `تم استلام طلب حجزك بنجاح يا ${patient} بتاريخ ${date}. ستتواصل معك العيادة لتأكيد الموعد.`;
-      bookingSuccess.style.display = "block";
-    });
-
-    // نافذة إضافة عيادة
-    const addDoctorModal = document.getElementById("addDoctorModal");
-    const addDoctorForm = document.getElementById("addDoctorForm");
-
-    function openAddModal(e) {
-      if (e) e.preventDefault();
-      addDoctorModal.classList.add("open");
-    }
-
-    document.getElementById("openAddDoctorBtn").addEventListener("click", openAddModal);
-    document.getElementById("heroAddBtn").addEventListener("click", openAddModal);
-    document.getElementById("closeAddModal").addEventListener("click", () => {
-      addDoctorModal.classList.remove("open");
-    });
-
-    addDoctorForm.addEventListener("submit", (e) => {
-      e.preventDefault();
-      const newDoc = {
-        name: document.getElementById("newDocName").value.trim(),
-        specialty: document.getElementById("newDocSpec").value,
-        governorate: document.getElementById("newDocGov").value,
-        address: document.getElementById("newDocAddress").value.trim(),
-        hours: document.getElementById("newDocHours").value.trim(),
-        phone: document.getElementById("newDocPhone").value.trim(),
-        icon: "🩺"
-      };
-      try {
-        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || "[]");
-        saved.unshift(newDoc);
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(saved));
-      } catch {}
-      allDoctors = loadDoctors();
-      renderDoctors();
-      addDoctorForm.reset();
-      addDoctorModal.classList.remove("open");
-      document.getElementById("doctors").scrollIntoView({ behavior: "smooth" });
-    });
-
-    window.addEventListener("click", (e) => {
-      if (e.target === bookingModal) bookingModal.classList.remove("open");
-      if (e.target === addDoctorModal) addDoctorModal.classList.remove("open");
-    });
-
-    renderDoctors();
+    function chip(b,s){document.querySelectorAll(".chip").forEach(x=>x.classList.remove("active"));b.classList.add("active");document.getElementById("sp").value=s;filterD();}
+    function openM(id){document.getElementById(id).classList.add("open")}
+    function closeM(id){document.getElementById(id).classList.remove("open")}
+    function openB(n){document.getElementById("docName").value=n;document.getElementById("mTitle").textContent="حجز عند "+n;openM("bookM");}
+    function book(e){e.preventDefault();toast("تم تأكيد حجز "+document.getElementById("pName").value+" عند "+document.getElementById("docName").value);e.target.reset();closeM("bookM");}
+    function addDoc(e){e.preventDefault();docs.unshift({n:nName.value,s:nSpec.value,t:nSpec.value,c:nCity.value,a:nAddr.value,p:nPhone.value});e.target.reset();closeM("joinM");filterD();toast("تمت إضافة الطبيب بنجاح!");}
+    function toast(m){const t=document.getElementById("tst");t.textContent=m;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),3500);}
+    render(docs);
   </script>
-</body><!-- بداية قسم تحميل التطبيق والتواصل -->
-<section id="app-and-contact" dir="rtl" style="max-width: 800px; margin: 40px auto; padding: 24px; background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 16px; font-family: Tahoma, Arial, sans-serif; text-align: center; box-shadow: 0 4px 12px rgba(0,0,0,0.05);">
-  
-  <!-- خانة تحميل التطبيق -->
-  <div style="background: linear-gradient(135deg, #0d6efd, #0a58ca); color: #ffffff; padding: 24px; border-radius: 12px; margin-bottom: 24px;">
-    <h2 style="margin: 0 0 10px; font-size: 22px;">📱 حمّل تطبيق دليل الأطباء في بغداد</h2>
-    <p style="margin: 0 0 18px; font-size: 15px; opacity: 0.95;">تصفح الأطباء والعيادات في بغداد بسهولة وسرعة على هاتفك الأندرويد (الإصدار 1.0.1)</p>
-    <a href="https://drive.google.com/uc?export=download&id=1aYJU-zUUbGbEBtSJCdwEZ3Nzz5lpD2Ib" 
-       target="_blank" 
-       rel="noopener"
-       style="display: inline-block; background: #ffffff; color: #0d6efd; padding: 12px 28px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 16px; box-shadow: 0 2px 6px rgba(0,0,0,0.15);">
-       ⬇️ تحميل التطبيق الآن (APK)
-    </a>
-  </div>
-
-  <!-- معلومات المطور والتواصل -->
-  <div style="padding-top: 8px;">
-    <h3 style="margin: 0 0 6px; color: #1e293b; font-size: 18px;">إدارة وتطوير: علاء الجابري</h3>
-    <p style="margin: 0 0 16px; color: #475569; font-size: 15px;">للاستفسار أو تسجيل العيادات في الدليل، تواصل معنا مباشرة:</p>
-    
-    <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px;">
-      <!-- زر الاتصال الهاتفي -->
-      <a href="tel:+9647704257094" 
-         style="display: inline-block; background: #1e293b; color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
-         📞 اتصال: 07704257094
-      </a>
-
-      <!-- زر واتساب -->
-      <a href="https://wa.me/9647704257094" 
-         target="_blank" 
-         rel="noopener"
-         style="display: inline-block; background: #25D366; color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
-         💬 واتساب مباشر
-      </a>
-
-      <!-- زر فيسبوك -->
-      <a href=https://www.facebook.com/share/1G5BmFxrtH/ 
-         target="_blank" 
-         rel="noopener"
-         style="display: inline-block; background: #1877F2; color: #ffffff; padding: 10px 20px; border-radius: 8px; text-decoration: none; font-weight: bold; font-size: 14px;">
-         📘 حساب فيسبوك
-      </a>
-    </div>
-  </div>
-
-</section>
-
-
+</body>
 </html>

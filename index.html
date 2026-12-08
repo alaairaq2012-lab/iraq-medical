@@ -6,6 +6,8 @@
   <title>دليلك الطبي العراقي | كل الأطباء في مكان واحد</title>
   <meta name="description" content="دليلك الطبي العراقي - كل الأطباء في مكان واحد. البحث عن الأطباء حسب الاختصاص ومعرفة عناوين العيادات في بغداد والمحافظات وأرقام الحجز المسبق. إدارة وبرمجة وتطوير علاء الجابري." />
   <meta name="keywords" content="دليلك الطبي العراقي, دليل الأطباء في العراق, أطباء بغداد, عيادات بغداد, حجز موعد طبيب, علاء الجابري" />
+  <meta name="author" content="علاء الجابري" />
+  <meta name="robots" content="index, follow" />
   <meta property="og:title" content="دليلك الطبي العراقي | كل الأطباء في مكان واحد" />
   <meta property="og:description" content="ابحث عن الطبيب المناسب حسب الاختصاص والمنطقة في بغداد والمحافظات." />
   <meta property="og:image" content="https://alaairaq2012-lab.github.io/iraq-medical/1796570878636.jpg" />
@@ -13,34 +15,40 @@
   <link rel="icon" type="image/png" href="file_00000000f228820aa10b79cf2bee4346.png" />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <style>
-    :root{--p:#0b5ed7;--pd:#063680;--pl:#e8f1ff;--red:#d92638;--gold:#ffd43b;--grn:#198754;--bg:#f2f7fe;--txt:#16243d;--mut:#5d6b82;--brd:#dce6f5}
+    :root{--p:#0b5ed7;--pd:#063680;--pl:#e8f1ff;--red:#d92638;--gold:#ffd43b;--grn:#198754;--bg:#f4f8fd;--txt:#16243d;--mut:#5d6b82;--brd:#dce6f5}
     *{box-sizing:border-box;margin:0;padding:0}
     body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--txt);line-height:1.65}
     a{text-decoration:none;color:inherit}
     .c{width:min(1180px,92%);margin:0 auto}
     header{background:#fff;border-bottom:1px solid var(--brd);position:sticky;top:0;z-index:99}
-    .nav{display:flex;align-items:center;justify-content:space-between;padding:8px 0;gap:12px}
-    .brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:1.15rem;color:var(--pd)}
-    .logo-img{width:48px;height:48px;border-radius:12px;object-fit:cover;border:1.5px solid var(--brd)}
+    .nav{display:flex;align-items:center;justify-content:space-between;padding:10px 0;gap:8px}
+    .brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:1.05rem;color:var(--pd);white-space:nowrap}
+    .logo-img{width:42px;height:42px;border-radius:11px;object-fit:cover;border:1.5px solid var(--brd);flex-shrink:0}
     .links{display:flex;gap:20px;font-weight:700;color:var(--mut)}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;cursor:pointer;font-family:inherit;font-weight:700;border-radius:11px;padding:9px 16px;font-size:.92rem}
+    .nav-acts{display:flex;gap:6px;flex-shrink:0}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:5px;border:none;cursor:pointer;font-family:inherit;font-weight:700;border-radius:10px;padding:8px 13px;font-size:.86rem;white-space:nowrap}
     .bp{background:linear-gradient(135deg,var(--p),var(--pd));color:#fff}
     .bo{background:#fff;color:var(--p);border:1.5px solid var(--p)}
     .bgold{background:var(--gold);color:#16243d;font-weight:900}
     .bfb{background:#1877f2;color:#fff}
-    .banner-wrap{background:linear-gradient(180deg,#063680,#0b5ed7);padding:18px 0 34px}
-    .poster-box{border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(0,0,0,.28);border:3px solid rgba(255,255,255,.35);background:#073b8c}
-    .poster-box img{width:100%;height:auto;display:block}
-    .search-card{background:#fff;margin:-22px auto 30px;position:relative;z-index:5;padding:16px;border-radius:18px;box-shadow:0 12px 30px rgba(11,94,215,.12);border:1px solid var(--brd)}
-    .sbox{display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:8px;margin-top:8px}
-    .sbox input,.sbox select{width:100%;padding:10px;border:1.5px solid var(--brd);border-radius:10px;font-family:inherit;background:#f8fbff}
-    .hi{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:30px}
-    .hc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:18px;text-align:center}
+    .hero{background:linear-gradient(135deg,#062f73 0%,#0b5ed7 55%,#2b82f6 100%);color:#fff;padding:44px 0 72px;position:relative;overflow:hidden}
+    .hero::after{content:"";position:absolute;inset:auto -10% -85px -10%;height:130px;background:var(--bg);border-radius:50% 50% 0 0}
+    .hg{display:grid;grid-template-columns:1.3fr .9fr;gap:26px;align-items:center;position:relative;z-index:2}
+    .badge{display:inline-block;background:var(--red);padding:5px 16px;border-radius:999px;font-weight:800;margin-bottom:10px}
+    .hero h1{font-size:clamp(1.75rem,4vw,2.75rem);font-weight:900;line-height:1.25;margin-bottom:8px}
+    .hero h1 span{color:var(--gold)}
+    .sbox{background:#fff;padding:10px;border-radius:16px;display:grid;grid-template-columns:1.3fr 1fr 1fr auto;gap:8px;margin-top:18px;box-shadow:0 14px 32px rgba(0,0,0,.18)}
+    .sbox input,.sbox select{width:100%;padding:10px;border:1.5px solid var(--brd);border-radius:10px;font-family:inherit;background:#f9fbff;color:var(--txt)}
+    .pills{display:grid;gap:10px}
+    .pill{background:#fff;color:var(--txt);padding:10px 15px;border-radius:999px;display:flex;align-items:center;gap:10px;font-weight:800;box-shadow:0 8px 18px rgba(0,0,0,.15)}
+    .pi{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;flex-shrink:0}
+    .hi{margin:-32px auto 34px;position:relative;z-index:5;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+    .hc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:18px;text-align:center;box-shadow:0 8px 24px rgba(11,94,215,.07)}
     .chips{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 18px}
     .chip{border:1.5px solid var(--brd);background:#fff;padding:6px 14px;border-radius:999px;font-family:inherit;font-weight:700;cursor:pointer}
     .chip.active,.chip:hover{background:var(--p);border-color:var(--p);color:#fff}
     .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;margin-bottom:36px}
-    .dc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px}
+    .dc{background:#fff;border:1px solid var(--brd);border-radius:16px;padding:16px;display:flex;flex-direction:column;gap:10px;box-shadow:0 8px 24px rgba(11,94,215,.06)}
     .dt{display:flex;gap:12px;align-items:center}
     .av{width:50px;height:50px;border-radius:14px;background:var(--pl);color:var(--pd);display:grid;place-items:center;font-weight:900;font-size:1.25rem;flex-shrink:0}
     .dm{background:#f8fbff;padding:10px;border-radius:10px;font-size:.88rem;color:var(--mut);display:grid;gap:4px}
@@ -48,17 +56,18 @@
     .da{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:auto}
     .apk-box{background:linear-gradient(135deg,#063680,#0b5ed7);color:#fff;border-radius:20px;padding:24px 28px;margin-bottom:24px;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
     .apk-info{display:flex;align-items:center;gap:14px}
-    .apk-logo{width:64px;height:64px;border-radius:16px;border:2px solid var(--gold);object-fit:cover;flex-shrink:0}
+    .apk-logo{width:62px;height:62px;border-radius:16px;border:2px solid var(--gold);object-fit:cover;flex-shrink:0}
     .dev{background:#fff;border:1.5px solid var(--brd);border-radius:18px;padding:20px 24px;margin-bottom:34px;display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}
-    footer{background:#062356;color:#dbeafe;padding:24px 0;text-align:center}
-    .f-logo{width:54px;height:54px;border-radius:14px;margin-bottom:8px;border:2px solid var(--gold)}
+    footer{background:#062356;color:#dbeafe;padding:26px 0;text-align:center}
+    .f-logo{width:52px;height:52px;border-radius:14px;margin-bottom:8px;border:2px solid var(--gold)}
     .mbg{position:fixed;inset:0;background:rgba(9,25,58,.6);display:none;align-items:center;justify-content:center;padding:16px;z-index:999}
     .mbg.open{display:flex}.mod{background:#fff;width:min(420px,100%);border-radius:16px;padding:20px}
     .fg{margin-bottom:10px}.fg label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
     .fg input{width:100%;padding:9px;border:1.5px solid var(--brd);border-radius:9px;font-family:inherit}
     .toast{position:fixed;bottom:20px;left:20px;background:var(--grn);color:#fff;padding:12px 18px;border-radius:12px;font-weight:700;display:none;z-index:1000}
     .toast.show{display:block}
-    @media(max-width:900px){.sbox,.hi{grid-template-columns:1fr}.links{display:none}}
+    @media(max-width:900px){.hg,.sbox,.hi{grid-template-columns:1fr}.links{display:none}}
+    @media(max-width:480px){.brand span{font-size:.92rem}.btn{padding:7px 10px;font-size:.78rem}}
   </style>
 </head>
 <body>
@@ -68,87 +77,92 @@
         <img class="logo-img" src="file_00000000f228820aa10b79cf2bee4346.png" alt="شعار دليلك الطبي العراقي" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
         <span>دليلك الطبي العراقي</span>
       </a>
-      <nav class="links"><a href="#doctors">الأطباء</a><a href="#app">تحميل التطبيق</a><a href="#management">إدارة الموقع</a></nav>
-      <div style="display:flex;gap:8px">
+      <nav class="links"><a href="#doctors">الأطباء</a><a href="#app">التطبيق</a><a href="#management">الإدارة</a></nav>
+      <div class="nav-acts">
         <button class="btn bo" onclick="openM('joinM')">انضم كطبيب</button>
         <a href="#app" class="btn bp">تحميل APK</a>
       </div>
     </div>
   </header>
 
-  <section class="banner-wrap">
-    <div class="c">
-      <div class="poster-box">
-        <img src="1796570878636.jpg" alt="دليلك الطبي العراقي" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/1796570878636.jpg';}" />
-      </div>
-    </div>
-  </section>
-
-  <section class="c search-card">
-    <strong style="color:var(--pd)">🔍 ابحث عن الطبيب المناسب بسهولة:</strong>
-    <div class="sbox">
-      <input id="q" placeholder="ابحث حسب الاسم أو الاختصاص أو المنطقة..." oninput="filterD()" />
-      <select id="sp" onchange="filterD()">
-        <option value="الكل">كل الاختصاصات</option>
-        <option value="قلبية">قلبية</option><option value="باطنية">باطنية</option>
-        <option value="أطفال">أطفال</option><option value="نسائية وتوليد">نسائية وتوليد</option>
-        <option value="عيون">عيون</option><option value="أسنان">أسنان</option>
-      </select>
-      <select id="ct" onchange="filterD()">
-        <option value="الكل">كل المناطق</option>
-        <option value="بغداد - المنصور">بغداد - المنصور</option><option value="بغداد - الكرادة">بغداد - الكرادة</option>
-        <option value="بغداد - الحارثية">بغداد - الحارثية</option><option value="البصرة">البصرة</option><option value="أربيل">أربيل</option>
-      </select>
-      <button class="btn bp" onclick="filterD()">بحث</button>
-    </div>
-  </section>
-
-  <section class="c hi">
-    <div class="hc"><h3>👨‍⚕️ أطباء معتمدون</h3><p style="color:var(--mut)">أطباء واستشاريون معتمدون في العراق.</p></div>
-    <div class="hc"><h3>📍 مواقع العيادات</h3><p style="color:var(--mut)">معرفة عناوين العيادات في بغداد والمحافظات.</p></div>
-    <div class="hc"><h3>🩺 اختصاصات متنوعة</h3><p style="color:var(--mut)">أرقام الاتصال والحجز المسبق في مكان واحد.</p></div>
-  </section>
-
-  <section class="c" id="doctors">
-    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
-      <h2 style="color:var(--pd)">دليل الأطباء والعيادات</h2>
-      <span id="cnt" style="color:var(--mut);font-weight:700"></span>
-    </div>
-    <div class="chips">
-      <button class="chip active" onclick="chip(this,'الكل')">الكل</button>
-      <button class="chip" onclick="chip(this,'قلبية')">قلبية</button>
-      <button class="chip" onclick="chip(this,'باطنية')">باطنية</button>
-      <button class="chip" onclick="chip(this,'أطفال')">أطفال</button>
-      <button class="chip" onclick="chip(this,'نسائية وتوليد')">نسائية وتوليد</button>
-      <button class="chip" onclick="chip(this,'عيون')">عيون</button>
-      <button class="chip" onclick="chip(this,'أسنان')">أسنان</button>
-    </div>
-    <div class="dgrid" id="grid"></div>
-  </section>
-
-  <section class="c" id="app">
-    <div class="apk-box">
-      <div class="apk-info">
-        <img class="apk-logo" src="file_00000000f228820aa10b79cf2bee4346.png" alt="أيقونة التطبيق" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
+  <main>
+    <section class="hero">
+      <div class="c hg">
         <div>
-          <h2 style="color:var(--gold)">📱 حمّل تطبيق دليلك الطبي العراقي (Android APK)</h2>
-          <p style="color:#dbeafe">صحتك .. أولويتنا. ثبّت التطبيق مباشرة على هاتفك للوصول السريع للأطباء والعيادات.</p>
-          <small style="color:#bfdbfe">الإصدار 1.0 • يعمل على أجهزة أندرويد</small>
+          <div class="badge">كل الأطباء في مكان واحد</div>
+          <h1><span>دليلك الطبي العراقي</span><br/>لصحة أفضل .. ولمجتمع أرقى</h1>
+          <p style="color:#dbeafe">ابحث عن الطبيب المناسب بسهولة وتعرّف على عناوين العيادات في بغداد والمحافظات مع الحجز المسبق.</p>
+          <div class="sbox">
+            <input id="q" placeholder="ابحث باسم الطبيب أو الاختصاص..." oninput="filterD()" />
+            <select id="sp" onchange="filterD()">
+              <option value="الكل">كل الاختصاصات</option>
+              <option value="قلبية">قلبية</option><option value="باطنية">باطنية</option>
+              <option value="أطفال">أطفال</option><option value="نسائية وتوليد">نسائية وتوليد</option>
+              <option value="عيون">عيون</option><option value="أسنان">أسنان</option>
+            </select>
+            <select id="ct" onchange="filterD()">
+              <option value="الكل">كل المحافظات</option>
+              <option value="بغداد - المنصور">بغداد - المنصور</option><option value="بغداد - الكرادة">بغداد - الكرادة</option>
+              <option value="بغداد - الحارثية">بغداد - الحارثية</option><option value="البصرة">البصرة</option><option value="أربيل">أربيل</option>
+            </select>
+            <button class="btn bp" onclick="filterD()">بحث</button>
+          </div>
+        </div>
+        <div class="pills" id="features">
+          <div class="pill"><span class="pi" style="background:#0b5ed7">🩺</span><span>البحث عن الأطباء حسب الاختصاص</span></div>
+          <div class="pill"><span class="pi" style="background:#198754">📍</span><span>معرفة عناوين العيادات في بغداد</span></div>
+          <div class="pill"><span class="pi" style="background:#fd7e14">📞</span><span>أرقام الاتصال والحجز المسبق</span></div>
+          <div class="pill"><span class="pi" style="background:#6f42c1">📱</span><span>تحميل تطبيقنا للوصول الأسرع</span></div>
         </div>
       </div>
-      <a class="btn bgold" href="app.apk" download="دليلك-الطبي-العراقي.apk" onclick="toast('بدأ تحميل ملف التطبيق APK...')">⬇️ تحميل التطبيق الآن (APK)</a>
-    </div>
-  </section>
+    </section>
 
-  <section class="c" id="management">
-    <div class="dev">
-      <div>
-        <h3 style="color:var(--pd);font-weight:900">💻 إدارة وبرمجة وتطوير علاء الجابري</h3>
-        <p style="color:var(--mut);font-weight:700">لأن صحتك تهمنا — للتواصل مع إدارة الموقع:</p>
+    <section class="c hi">
+      <div class="hc"><h3>👨‍⚕️ أطباء معتمدون</h3><p style="color:var(--mut)">نخبة من الاستشاريين والأطباء المعتمدين.</p></div>
+      <div class="hc"><h3>📍 مواقع العيادات</h3><p style="color:var(--mut)">عناوين دقيقة في بغداد والمحافظات.</p></div>
+      <div class="hc"><h3>🏥 اختصاصات متنوعة</h3><p style="color:var(--mut)">كل التخصصات الطبية في مكان واحد.</p></div>
+    </section>
+
+    <section class="c" id="doctors">
+      <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <h2 style="color:var(--pd)">دليل الأطباء والعيادات</h2>
+        <span id="cnt" style="color:var(--mut);font-weight:700"></span>
       </div>
-      <a class="btn bfb" href="https://www.facebook.com/share/1HLcaEKdns/" target="_blank" rel="noopener noreferrer">حساب الفيسبوك — علاء الجابري</a>
-    </div>
-  </section>
+      <div class="chips">
+        <button class="chip active" onclick="chip(this,'الكل')">الكل</button>
+        <button class="chip" onclick="chip(this,'قلبية')">قلبية</button>
+        <button class="chip" onclick="chip(this,'باطنية')">باطنية</button>
+        <button class="chip" onclick="chip(this,'أطفال')">أطفال</button>
+        <button class="chip" onclick="chip(this,'نسائية وتوليد')">نسائية وتوليد</button>
+        <button class="chip" onclick="chip(this,'عيون')">عيون</button>
+        <button class="chip" onclick="chip(this,'أسنان')">أسنان</button>
+      </div>
+      <div class="dgrid" id="grid"></div>
+    </section>
+
+    <section class="c" id="app">
+      <div class="apk-box">
+        <div class="apk-info">
+          <img class="apk-logo" src="file_00000000f228820aa10b79cf2bee4346.png" alt="أيقونة التطبيق" onerror="if(!this.dataset.r){this.dataset.r=1;this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png';}" />
+          <div>
+            <h2 style="color:var(--gold)">📱 حمّل تطبيق دليلك الطبي العراقي (Android APK)</h2>
+            <p style="color:#dbeafe">صحتك .. أولويتنا. ثبّت التطبيق مباشرة على هاتفك للوصول السريع للأطباء.</p>
+          </div>
+        </div>
+        <a class="btn bgold" href="app.apk" download="دليلك-الطبي-العراقي.apk" onclick="toast('بدأ تحميل ملف التطبيق APK...')">⬇️ تحميل التطبيق الآن (APK)</a>
+      </div>
+    </section>
+
+    <section class="c" id="management">
+      <div class="dev">
+        <div>
+          <h3 style="color:var(--pd);font-weight:900">💻 إدارة وبرمجة وتطوير علاء الجابري</h3>
+          <p style="color:var(--mut);font-weight:700">للتواصل مع إدارة ومطور الموقع عبر فيسبوك:</p>
+        </div>
+        <a class="btn bfb" href="https://www.facebook.com/share/1HLcaEKdns/" target="_blank" rel="noopener noreferrer">حساب الفيسبوك — علاء الجابري</a>
+      </div>
+    </section>
+  </main>
 
   <footer>
     <div class="c">
@@ -174,7 +188,7 @@
     <form onsubmit="addDoc(event)">
       <div class="fg"><label>اسم الطبيب</label><input id="nName" required placeholder="د. ..." /></div>
       <div class="fg"><label>الاختصاص</label><input id="nSpec" required placeholder="قلبية، باطنية..." /></div>
-      <div class="fg"><label>المنطقة / المحافظة</label><input id="nCity" required placeholder="بغداد - المنصور" /></div>
+      <div class="fg"><label>المحافظة / المنطقة</label><input id="nCity" required placeholder="بغداد - المنصور" /></div>
       <div class="fg"><label>العنوان</label><input id="nAddr" required placeholder="اسم الشارع أو المجمع" /></div>
       <div class="fg"><label>الهاتف</label><input id="nPhone" type="tel" required placeholder="0770xxxxxxx" /></div>
       <button class="btn bp" style="width:100%">إضافة للدليل</button>

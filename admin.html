@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>إدارة دليلك الطبي العراقي | علاء الجابري</title>
+  <link rel="icon" type="image/png" href="file_00000000f228820aa10b79cf2bee4346.png" />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <style>
+    :root{--nv:#092550;--gd:#ffd43b;--p:#0b5ed7;--rd:#d92638;--gr:#198754;--bg:#f4f8fd;--cd:#fff;--tx:#16243d;--mt:#5d6b82;--br:#dce6f5}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:'Cairo',sans-serif;background:var(--bg);color:var(--tx);line-height:1.6}
+    .c{width:min(1050px,93%);margin:0 auto}
+    header{background:var(--nv);color:#fff;padding:12px 0;margin-bottom:22px}
+    .nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:900}
+    .brand img{width:40px;height:40px;border-radius:10px;border:1.5px solid var(--gd)}
+    .card{background:var(--cd);border:1px solid var(--br);border-radius:16px;padding:20px;margin-bottom:18px;box-shadow:0 6px 20px rgba(9,37,80,.06)}
+    .login{max-width:410px;margin:48px auto}
+    .fg{margin-bottom:12px}.fg label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
+    .fg input,.fg select{width:100%;padding:10px;border:1.5px solid var(--br);border-radius:10px;font-family:inherit;background:#f8fbff}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:none;cursor:pointer;font-family:inherit;font-weight:800;border-radius:10px;padding:9px 15px;font-size:.9rem}
+    .bp{background:var(--p);color:#fff}.bgd{background:var(--gd);color:var(--nv)}.bgr{background:var(--gr);color:#fff}.brd{background:var(--rd);color:#fff}.bo{background:#fff;color:var(--nv);border:1.5px solid var(--br)}
+    .tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+    .tab{padding:9px 16px;border-radius:999px;border:1.5px solid var(--br);background:#fff;font-family:inherit;font-weight:800;cursor:pointer}
+    .tab.active{background:var(--nv);color:#fff;border-color:var(--nv)}
+    .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:12px}
+    .item{background:#f8fbff;border:1px solid var(--br);border-radius:14px;padding:14px;display:flex;flex-direction:column;gap:8px}
+    .acts{display:flex;gap:8px;margin-top:auto;flex-wrap:wrap}
+    .fgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+    .err{color:var(--rd);font-weight:700;font-size:.9rem;margin-top:8px}
+    .hide{display:none!important}
+    .toast{position:fixed;bottom:18px;left:18px;background:var(--gr);color:#fff;padding:11px 16px;border-radius:12px;font-weight:700;display:none;z-index:999}
+    .toast.show{display:block}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="c nav">
+      <div class="brand">
+        <img src="file_00000000f228820aa10b79cf2bee4346.png" alt="الشعار" onerror="this.src='https://raw.githubusercontent.com/alaairaq2012-lab/iraq-medical/main/file_00000000f228820aa10b79cf2bee4346.png'" />
+        <div><div>لوحة تحكم الأدمن — دليلك الطبي العراقي</div><small style="color:var(--gd)">إدارة وإعداد وتطوير علاء الجابري</small></div>
+      </div>
+      <div style="display:flex;gap:8px">
+        <a href="index.html" class="btn bgd">🌐 عرض الموقع</a>
+        <button id="outBtn" class="btn brd hide">خروج</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="c">
+    <section id="loginBox" class="card login">
+      <h2 style="color:var(--nv);margin-bottom:12px;text-align:center">🔐 دخول المدير فقط</h2>
+      <form id="loginForm">
+        <div class="fg"><label>البريد الإلكتروني</label><input id="em" type="email" value="alaairaq2012@gmail.com" required /></div>
+        <div class="fg"><label>كلمة السر</label><input id="pw" type="password" required placeholder="أدخل كلمة السر" /></div>
+        <button class="btn bp" style="width:100%">دخول إلى لوحة التحكم</button>
+        <div id="lErr" class="err"></div>
+      </form>
+    </section>
+
+    <section id="panel" class="hide">
+      <div class="tabs">
+        <button class="tab active" data-t="tab1">📋 الأطباء والمراكز (<span id="cDocs">0</span>)</button>
+        <button class="tab" data-t="tab2">📩 طلبات التسجيل (<span id="cReqs">0</span>)</button>
+        <button class="tab" data-t="tab3">📅 الحجوزات (<span id="cBooks">0</span>)</button>
+      </div>
+
+      <div id="tab1">
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;margin-bottom:12px">
+            <h3>➕ إضافة طبيب / مركز جديد</h3>
+            <button id="seedBtn" class="btn bo">⚡ إضافة البيانات الافتراضية (11 قسم)</button>
+          </div>
+          <form id="addForm">
+            <div class="fgrid">
+              <div class="fg"><label>القسم</label>
+                <select id="k">
+                  <option>الأطباء</option><option>المستشفيات</option><option>الصيدليات</option><option>المختبرات</option>
+                  <option>الأشعة</option><option>السونار</option><option>الرنين المغناطيسي</option><option>المفراس الحلزوني</option>
+                  <option>التجهيزات الطبية</option><option>العلاج الطبيعي</option><option>مذاخر الأدوية</option>
+                </select>
+              </div>
+              <div class="fg"><label>الاسم</label><input id="n" required placeholder="د. ... أو اسم المركز" /></div>
+              <div class="fg"><label>التخصص / الخدمة</label><input id="t" required placeholder="استشاري، فحوصات..." /></div>
+              <div class="fg"><label>المنطقة / المحافظة</label><input id="c" required placeholder="بغداد - المنصور" /></div>
+              <div class="fg"><label>العنوان</label><input id="a" required placeholder="الشارع أو المجمع" /></div>
+              <div class="fg"><label>رقم الهاتف</label><input id="p" required placeholder="0770xxxxxxx" /></div>
+            </div>
+            <button class="btn bp" style="margin-top:8px">💾 حفظ ونشر في الموقع</button>
+          </form>
+        </div>
+        <div class="card"><h3 style="margin-bottom:12px">العناصر المنشورة حالياً</h3><div id="docsList" class="grid"></div></div>
+      </div>
+
+      <div id="tab2" class="card hide"><h3 style="margin-bottom:12px">طلبات تسجيل العيادات والمراكز</h3><div id="reqsList" class="grid"></div></div>
+      <div id="tab3" class="card hide"><h3 style="margin-bottom:12px">حجوزات المرضى</h3><div id="booksList" class="grid"></div></div>
+    </section>
+  </main>
+
+  <div id="tst" class="toast"></div>
+
+  <script type="module">
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
+    import { getAuth, signInWithEmailAndPassword, signOut, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+    import { getFirestore, collection, addDoc, getDocs, deleteDoc, doc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+    const firebaseConfig = {
+      apiKey: "AIzaSyADMBcNAELrAplKtFoj7ay5Wg5GpGpfiSY",
+      authDomain: "iraq-medical.firebaseapp.com",
+      projectId: "iraq-medical",
+      storageBucket: "iraq-medical.firebasestorage.app",
+      messagingSenderId: "907624796996",
+      appId: "1:907624796996:web:69c3f381c66312168a7d11"
+    };
+    const app = initializeApp(firebaseConfig);
+    const auth = getAuth(app);
+    const db = getFirestore(app);
+    const esc = s => String(s||"").replace(/[&<>"']/g, m => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]));
+    const toast = m => { const t=document.getElementById("tst"); t.textContent=m; t.classList.add("show"); setTimeout(()=>t.classList.remove("show"),3000); };
+
+    document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{
+      document.querySelectorAll(".tab").forEach(x=>x.classList.remove("active")); b.classList.add("active");
+      ["tab1","tab2","tab3"].forEach(id=>document.getElementById(id).classList.toggle("hide", id!==b.dataset.t));
+    });
+
+    document.getElementById("loginForm").onsubmit = async e => {
+      e.preventDefault();
+      document.getElementById("lErr").textContent = "";
+      try { await signInWithEmailAndPassword(auth, em.value.trim(), pw.value); }
+      catch { document.getElementById("lErr").textContent = "البريد أو كلمة السر غير صحيحة!"; }
+    };
+    document.getElementById("outBtn").onclick = () => signOut(auth);
+
+    onAuthStateChanged(auth, user => {
+      const ok = user && user.email === "alaairaq2012@gmail.com";
+      document.getElementById("loginBox").classList.toggle("hide", !!ok);
+      document.getElementById("panel").classList.toggle("hide", !ok);
+      document.getElementById("outBtn").classList.toggle("hide", !ok);
+      if (ok) loadAll();
+    });
+
+    async function loadAll() {
+      const [dS, rS, bS] = await Promise.all([getDocs(collection(db,"doctors")), getDocs(collection(db,"requests")), getDocs(collection(db,"bookings"))]);
+      document.getElementById("cDocs").textContent = dS.size;
+      document.getElementById("cReqs").textContent = rS.size;
+      document.getElementById("cBooks").textContent = bS.size;
+
+      document.getElementById("docsList").innerHTML = dS.empty ? "<p>لا توجد عناصر مضافة بعد.</p>" : dS.docs.map(x=>{const d=x.data();return`
+        <div class="item"><strong>${esc(d.n)} <small style="color:var(--p)">(${esc(d.k)})</small></strong><small>${esc(d.t)}</small><small>📍 ${esc(d.c)} - ${esc(d.a)}</small><small dir="ltr">📞 ${esc(d.p)}</small>
+        <div class="acts"><button class="btn brd" onclick="del('doctors','${x.id}')">🗑️ حذف</button></div></div>`;}).join("");
+
+      document.getElementById("reqsList").innerHTML = rS.empty ? "<p>لا توجد طلبات جديدة.</p>" : rS.docs.map(x=>{const d=x.data();return`
+        <div class="item"><strong>${esc(d.n)} (${esc(d.k)})</strong><small>${esc(d.t)}</small><small>📍 ${esc(d.c)} - ${esc(d.a)}</small><small dir="ltr">📞 ${esc(d.p)}</small>
+        <div class="acts"><button class="btn bgr" onclick="approve('${x.id}')">✅ موافقة ونشر</button><button class="btn brd" onclick="del('requests','${x.id}')">❌ حذف</button></div></div>`;}).join("");
+
+      document.getElementById("booksList").innerHTML = bS.empty ? "<p>لا توجد حجوزات حالياً.</p>" : bS.docs.map(x=>{const d=x.data();return`
+        <div class="item"><strong>المريض: ${esc(d.patient)}</strong><small>عند: ${esc(d.doctor)}</small><small>📅 ${esc(d.date)}</small><small dir="ltr">📞 ${esc(d.phone)}</small>
+        <div class="acts"><a class="btn bp" href="tel:${esc(d.phone)}">📞 اتصال</a><button class="btn brd" onclick="del('bookings','${x.id}')">حذف</button></div></div>`;}).join("");
+    }
+
+    document.getElementById("addForm").onsubmit = async e => {
+      e.preventDefault();
+      await addDoc(collection(db,"doctors"), {n:n.value.trim(),k:k.value,t:t.value.trim(),c:c.value.trim(),a:a.value.trim(),p:p.value.trim(),at:serverTimestamp()});
+      e.target.reset(); toast("تم النشر في الموقع بنجاح!"); loadAll();
+    };
+
+    window.del = async (col, id) => { if(confirm("هل تريد الحذف؟")){ await deleteDoc(doc(db,col,id)); toast("تم الحذف"); loadAll(); } };
+    window.approve = async id => {
+      const snap = await getDocs(collection(db,"requests"));
+      const item = snap.docs.find(x=>x.id===id); if(!item) return;
+      await addDoc(collection(db,"doctors"), {...item.data(), at:serverTimestamp()});
+      await deleteDoc(doc(db,"requests",id)); toast("تمت الموافقة والنشر!"); loadAll();
+    };
+
+    document.getElementById("seedBtn").onclick = async () => {
+      const base=[
+        {n:"د. أحمد عبد الستار الجبوري",k:"الأطباء",t:"استشاري أمراض القلب والقسطرة",c:"بغداد - الحارثية",a:"شارع الكندي - مجمع الرافدين",p:"07701234567"},
+        {n:"مستشفى الرافدين الأهلي",k:"المستشفيات",t:"طوارئ وعمليات جراحية 24 ساعة",c:"بغداد - الكرادة",a:"ساحة كهرمانة",p:"07711234567"},
+        {n:"صيدلية الشفاء المركزية",k:"الصيدليات",t:"صرف الوصفات والأدوية 24 ساعة",c:"بغداد - المنصور",a:"تقاطع الرواد",p:"07721234567"},
+        {n:"مختبر النخبة التخصصي",k:"المختبرات",t:"تحليلات مرضية وهرمونات",c:"بغداد - الحارثية",a:"شارع الكندي الطبي",p:"07811234567"},
+        {n:"مركز بغداد للأشعة",k:"الأشعة",t:"أشعة رقمية وتشخيصية",c:"بغداد - الكرادة",a:"شارع السعدون الطبي",p:"07731234567"},
+        {n:"مركز دجلة للسونار",k:"السونار",t:"سونار رباعي الأبعاد والدوبلر",c:"بغداد - المنصور",a:"شارع الأميرات",p:"07901234567"},
+        {n:"مركز الهدى للرنين المغناطيسي",k:"الرنين المغناطيسي",t:"رنين مغناطيسي مفتوح ومغلق",c:"البصرة",a:"العشار - شارع الوطن",p:"07741234567"},
+        {n:"مركز الفرات للمفراس الحلزوني",k:"المفراس الحلزوني",t:"مفراس حلزوني 128 شريحة",c:"النجف",a:"شارع الكوفة",p:"07821234567"},
+        {n:"شركة العراق للتجهيزات الطبية",k:"التجهيزات الطبية",t:"أجهزة طبية ومستلزمات",c:"بغداد - الكرادة",a:"باب المعظم",p:"07751234567"},
+        {n:"مركز القمة للعلاج الطبيعي",k:"العلاج الطبيعي",t:"تأهيل المفاصل والفقرات",c:"أربيل",a:"شارع 60 متري",p:"07501234567"},
+        {n:"مذخر دجلة لتجارة الأدوية",k:"مذاخر الأدوية",t:"تجهيز الصيدليات والمراكز",c:"بغداد - المنصور",a:"شارع 14 رمضان",p:"07761234567"}
+      ];
+      for(const x of base) await addDoc(collection(db,"doctors"), {...x, at:serverTimestamp()});
+      toast("تمت إضافة جميع الأقسام بنجاح!"); loadAll();
+    };
+  </script>
+</body>
+</html>
